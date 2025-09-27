@@ -1,0 +1,5 @@
+{
+  "name": "Invoice OCR Extractor",
+  "description": "An intelligent invoice processing application that uses Gemini to extract tabular data from uploaded invoice images. It allows for manual correction, data validation, and exporting to Excel (XLSX) or CSV.",
+  "requestFramePermissions": []
+}
